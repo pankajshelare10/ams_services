@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Maintain Pro | Client Portal</title>
+
+    <link rel="stylesheet" href="portal.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!--================ HEADER ================-->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <img src="1000039271.png" alt="Maintain Pro">
+
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="aboutus.html">About Us</a></li>
+
+                 <li><a href="portal.html" class="active">Client Portal</a></li>
+
+                <li><a href="services.html">Services</a></li>
+
+                <li><a href="testimonials.html">Testimonials</a></li>
+
+                <li><a href="support.html">Support</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <div class="hamburger" id="hamburger">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!--================ HERO ================-->
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>Secure Client Portal</h1>
+
+            <p>
+
+                Access your AMC contracts, monitor real-time maintenance status,
+                track engineers, download documents and manage support requests
+                from one secure dashboard.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!--================ LOGIN ================-->
+
+    <section class="login-section">
+
+        <div class="login-card" id="loginCard">
+
+            <div class="login-icon">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+            </div>
+
+            <h2>Client Authentication</h2>
+
+            <p>
+
+                Login securely to view your maintenance contracts,
+                live service status and AMC reports.
+
+            </p>
+
+            <form id="loginForm">
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-building"></i>
+
+                    <input type="text"
+                        id="company"
+                        placeholder="Company Name"
+                        required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-id-card"></i>
+
+                    <input type="text"
+                        id="clientId"
+                        placeholder="Client ID"
+                        required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input type="email"
+                        id="email"
+                        placeholder="Corporate Email"
+                        required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input type="password"
+                        id="password"
+                        placeholder="Password"
+                        required>
+
+                </div>
+
+                <div class="options">
+
+                    <label>
+
+                        <input type="checkbox">
+
+                        Remember Me
+
+                    </label>
+
+                    <a href="#">Forgot Password?</a>
+
+                </div>
+
+                <button type="submit">
+
+                    <i class="fa-solid fa-right-to-bracket"></i>
+
+                    Secure Login
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+        <!--================ CLIENT DASHBOARD ================-->
+
+    <section class="dashboard hidden" id="dashboard">
+
+        <div class="dashboard-header">
+
+            <div>
+
+                <h2>👋 Welcome,  Client.</h2>
+
+                <p>
+                    Monitor your Annual Maintenance Contract,
+                    service requests and engineer activities in real time.
+                </p>
+
+            </div>
+
+            <div class="live-status">
+
+                <span class="live-dot"></span>
+
+                Live Monitoring
+
+            </div>
+
+        </div>
+
+
+
+        <!--================ CONTRACT OVERVIEW ================-->
+
+        <div class="overview-grid">
+
+            <div class="overview-card">
+
+                <i class="fa-solid fa-file-contract"></i>
+
+                <h3>Contract Number</h3>
+
+                <h4>AMC-2026-1048</h4>
+
+            </div>
+
+            <div class="overview-card">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <h3>Contract Status</h3>
+
+                <h4 class="active-status">🟢 Active</h4>
+
+            </div>
+
+            <div class="overview-card">
+
+                <i class="fa-solid fa-calendar-days"></i>
+
+                <h3>Expiry Date</h3>
+
+                <h4>30 Dec 2026</h4>
+
+            </div>
+
+            <div class="overview-card">
+
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                <h3>Next Service</h3>
+
+                <h4>15 Aug 2026</h4>
+
+            </div>
+
+        </div>
+
+
+
+        <!--================ STATUS TRACKER ================-->
+
+        <div class="status-section">
+
+            <h2>
+
+                📊 Service Status Tracking
+
+            </h2>
+
+            <div class="timeline">
+
+                <div class="step completed">
+
+                    <div class="circle">✔</div>
+
+                    <p>Request Raised</p>
+
+                </div>
+
+                <div class="line"></div>
+
+                <div class="step completed">
+
+                    <div class="circle">✔</div>
+
+                    <p>Engineer Assigned</p>
+
+                </div>
+
+                <div class="line"></div>
+
+                <div class="step completed">
+
+                    <div class="circle">✔</div>
+
+                    <p>Travelling</p>
+
+                </div>
+
+                <div class="line"></div>
+
+                <div class="step current">
+
+                    <div class="circle">⏳</div>
+
+                    <p>Work In Progress</p>
+
+                </div>
+
+                <div class="line"></div>
+
+                <div class="step">
+
+                    <div class="circle">○</div>
+
+                    <p>Completed</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!--================ ENGINEER CARD ================-->
+
+        <div class="engineer-card">
+
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400"
+                alt="Engineer">
+
+            <div>
+
+                <h2>👨‍🔧 Assigned Engineer</h2>
+
+                <p><strong>Name :</strong> Rahul Sharma</p>
+
+                <p><strong>Department :</strong> Electrical Maintenance</p>
+
+                <p><strong>Status :</strong> 🚗 Travelling</p>
+
+                <p><strong>ETA :</strong> 22 Minutes</p>
+
+            </div>
+
+        </div>
+
+
+
+        <!--================ SERVICE PROGRESS ================-->
+
+        <div class="progress-card">
+
+            <h2>📈 AMC Service Progress</h2>
+
+            <div class="progress-bar">
+
+                <div class="progress-fill">
+
+                    75%
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!--================ STATISTICS ================-->
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+
+                <h2>18</h2>
+
+                <p>Total Visits</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2>16</h2>
+
+                <p>Completed</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2>2</h2>
+
+                <p>Pending</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2>4.9 ⭐</h2>
+
+                <p>Customer Rating</p>
+
+            </div>
+
+        </div>
+                <!--================ UPCOMING MAINTENANCE ================-->
+
+        <div class="schedule-section">
+
+            <h2>📅 Upcoming Maintenance Schedule</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Date</th>
+
+                        <th>Service</th>
+
+                        <th>Engineer</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>15 Aug 2026</td>
+
+                        <td>HVAC Inspection</td>
+
+                        <td>Rahul Sharma</td>
+
+                        <td><span class="scheduled">🟢 Scheduled</span></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>22 Aug 2026</td>
+
+                        <td>Generator Maintenance</td>
+
+                        <td>Priya Singh</td>
+
+                        <td><span class="pending">🟡 Pending</span></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>30 Aug 2026</td>
+
+                        <td>Electrical Audit</td>
+
+                        <td>Ajay Kumar</td>
+
+                        <td><span class="completed">✅ Completed</span></td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <!--================ DOCUMENTS ================-->
+
+        <div class="documents-section">
+
+            <h2>📂 Contract Documents</h2>
+
+            <div class="document-grid">
+
+                <button id="agreementBtn">📄 Download Agreement</button>
+
+                <button id="invoiceBtn">🧾 View Invoice</button>
+
+                <button id="historyBtn">📑 Service History</button>
+
+                <button id="certificateBtn">🏆 AMC Certificate</button>
+
+            </div>
+
+        </div>
+
+        <!--================ NOTIFICATIONS ================-->
+
+        <div class="notification-section">
+
+            <h2>🔔 Recent Notifications</h2>
+
+            <ul>
+
+                <li>✅ Engineer assigned successfully.</li>
+
+                <li>📅 Preventive maintenance scheduled for 15 Aug.</li>
+
+                <li>📄 Invoice generated successfully.</li>
+
+                <li>⭐ Please rate your previous maintenance visit.</li>
+
+            </ul>
+
+        </div>
+
+        <!--================ QUICK ACTIONS ================-->
+
+        <div class="quick-actions">
+
+            <h2>⚡ Quick Actions</h2>
+
+            <div class="action-grid">
+
+                <button id="supportBtn">🛠 Raise Support</button>
+
+                <button id="trackBtn">📍 Track Engineer</button>
+
+                <button id="visitBtn">📅 Schedule Visit</button>
+
+                <button id="renewBtn">♻ Renew AMC</button>
+
+                <button id="managerBtn">📞 Contact Manager</button>
+
+                <button id="logoutBtn">🚪 Logout</button>
+
+            </div>
+
+        </div>
+
+        <!--================ RATING ================-->
+
+        <div class="rating-section">
+
+            <h2>⭐ Rate Our Service</h2>
+
+            <div class="stars">
+
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+
+            </div>
+
+            <button id="ratingBtn">
+
+                Submit Rating
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!--================ POPUP MODAL ================-->
+
+    <div class="popup-overlay" id="popupOverlay">
+
+        <div class="popup-box">
+
+            <div class="popup-icon" id="popupIcon">
+
+                🎉
+
+            </div>
+
+            <h2 id="popupTitle">
+
+                Success
+
+            </h2>
+
+            <p id="popupMessage">
+
+                Your action was completed successfully.
+
+            </p>
+
+            <button id="closePopup">
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!--================ FOOTER ================-->
+
+    <footer>
+
+        @maintainpro
+
+    </footer>
+
+    <script src="portal.js"></script>
+
+</body>
+
+</html>
